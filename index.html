@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gbair</title>
+    <link rel="stylesheet" href="asset/css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!--------Header Section---------->
+    <div>
+        <header class="header-section">
+            <img class="desktop-logo" src="asset/logo/b2b_b2cgbanewlogo-white.png" alt="TravRox-logo" width="58px"
+                height="60px" style="padding-right:5px;" />
+            <div>
+
+            </div>
+            <nav class="nav-section">
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About us</a></li>
+                    <li><a href="">Contact us</a></li>
+                </ul>
+            </nav>
+            <div class="ham-nav">
+                <img class="mobile-logo" src="asset/logo/b2b_b2cgbanewlogo-white.png" alt="TravRox-logo" width="58px"
+                    height="60px" style="padding-right:5px;" />
+                <div class="mobile-nav">
+                    <img class="ham" src="asset/Icons/Hamburger_icon.svg.png" id="hamburgerIcon" onclick=toggleSwitch()
+                        width="25px" height="25px" />
+                </div>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <img src="asset/Icons/53235-200.png" width="30px" id="closeIcon" onclick=toggleSwitch() height="30px" />
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Login / Register</a></li>
+                </ul>
+            </div>
+            <div>
+                <button class="btn"><i class="fa-solid fa-user"></i>Login/Register</button>
+            </div>
+            <!-- <div class="ham-nav" >
+            <img class="mobile-logo" src="asset/logo/b2b_b2cgbanewlogo-white.png" alt="TravRox-logo" width="58px" height="60px"
+                style="padding-right:5px;" />
+            <div class="mobile-nav">
+                <img class="ham" src="asset/Icons/Hamburger_icon.svg.png" id="hamburgerIcon" onclick=toggleSwitch() width="25px"
+                    height="25px" />
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <img src="asset/Icons/53235-200.png" width="30px" id="closeIcon" onclick=toggleSwitch() height="30px" />
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Login / Register</a></li>
+            </ul>
+        </div> -->
+
+
+        </header>
+
+
+
+        <main>
+            <div class="banner" id="banner">
+
+                <div class="svg-left-icon" onclick="previousImage()">
+                    <i class="fa-solid fa-chevron-left arrow"></i>
+                </div>
+                <div class="svg-right-icon" onclick="nextImage()">
+                    <i class="fa-solid fa-chevron-right arrow"></i>
+                </div>
+            </div>
+    </div>
+    <div class="about-us">
+        <h2>About us</h2>
+        <p>Welcome to TravROX, your global partner in simplifying travel solutions for businesses worldwide. We offer a
+            comprehensive
+            range of travel solutions including Hotels , Transfers & Sightsseing. Driven by a technology; Our modular
+            architecture
+            supports the integration of new travel products and enables expansion into new geographies. Trusted by a
+            vast network of
+            travel ecosystems globally, TravROX travel APIs facilitate seamless connectivity and enhance efficiency
+            across the travel
+            sector. Join TravROX and experience travel made easy and simple through innovative technology and
+            unparalleled service
+        </p>
+    </div>
+    <!---------------Images-slider----------- -->
+    <div class="image-slider">
+        <div class="images">
+            <img src="asset/images/Image Column.png" width="350" height="450" />
+            <img src="asset/images/Main Image.png" width="350" height="450" />
+            <img src="asset/images/Image Column (1).png" width="350" height="450" />
+            <img src="asset/images/image 14.png" width="350" height="450" style="border-radius:10px;" />
+        </div>
+
+    </div>
+
+
+    <div class="work-us">
+        <h3>Why Work with Us</h3>
+        <div class="para">
+            <p>We redefine how travel business connect and grow</p>
+            <p>Our Api driven platform ensures seamless operations our global reach.with Travox,you again</p>
+            <p>speed,reliability, limetless & oppurtinities</p>
+        </div>
+    </div>
+    <!---------------------Description---------------->
+    <div class="container">
+        <div class="work-container">
+            <div class="work-item1">
+                <img src="asset/Icons/Frame.svg" />
+                <h4>Booking Isurance</h4>
+            </div>
+            <p>Review and confirm all bookings with 100% accuracy</p>
+        </div>
+        <div class="work-container">
+            <div class="work-item1">
+                <img src="asset/Icons/Frame.svg" />
+                <h4>Single XML</h4>
+            </div>
+            <p>with leading LCC & full-service domestic carriers</p>
+        </div>
+        <div class="work-container">
+            <div class="work-item1">
+                <img src="asset/Icons/Frame.svg" />
+                <h4>Discover 60+</h4>
+            </div>
+            <p>60+ hotel suppilers intergrated on portal</p>
+        </div>
+        <div class="work-container">
+            <div class="work-item1">
+                <img src="asset/Icons/Frame.svg" />
+                <h4>Deposit incentive</h4>
+            </div>
+            <p>Enjoy the benefit of Deposit incentive Upto to 2%</p>
+        </div>
+        <div class="work-container">
+            <div class="work-item1">
+                <img src="asset/Icons/Frame.svg" />
+                <h4>Customer Support</h4>
+            </div>
+            <p>24X7 customer and technical support</p>
+        </div>
+        <div class="work-container">
+            <div class="work-item1">
+                <img src="asset/Icons/Frame.svg" />
+                <h4>Global Network</h4>
+            </div>
+            <p>2000+ API customters worldwide</p>
+        </div>
+    </div>
+    </div>
+    <div class="alert-banner">
+        <div class="scrolling-text">
+            <p style="width:991px;height:3.15vh;">Limited Time offer!Up to 30% OFF Holiday Packages - Book Now and Save
+                Big!
+            </p>
+            <p style="width:991px;height:3.15vh;">Limited Time offer!Up to 30% OFF Holiday Packages - Book Now and Save
+                Big!
+            </p>
+        </div>
+    </div>
+    <div>
+        <div class="work-us" style="margin-top:30px;margin-bottom:1px;">
+            <h3>API Connect</h3>
+        </div>
+        <img class="api-img" src="asset/images/Frame 1000004610 (3).svg" alt="api-connect-img" width="1000px"
+            height="814px" />
+    </div>
+    </main>
+    <!----------------------Footer---------------------------------->
+    <footer>
+        <div class="main-footer">
+            <div class="footer-img">
+                <img src="asset/logo/b2b_b2cgbanewlogo-white.png" alt="logo" width="90px" height="100px"
+                    style="background-color: white;" class="logo-desktop" />
+                <img src="asset/logo/b2b_b2cgbanewlogo-white.png" alt="logo" width="50px" height="55px"
+                    style="background-color: white;" class="logo-mobile" />
+                <p>Experience Seamless Travel Connectivity with TravROX</p>
+                <hr width="100%" class="img-line">
+            </div>
+
+            <div class="footer-lists">
+
+                <div class="footer-list">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="">Home</a></li>
+                        <li><a href="">About Us</a></li>
+                        <li><a href="">Contact Us</a></li>
+
+                    </ul>
+                </div>
+                <div class="footer-list">
+                    <h4>Privacy Policy</h4>
+                    <ul>
+                        <li><a href="">Privacy Policy</a></li>
+                        <li><a href="">Terms and Condition</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-list" id="contact-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info-list">
+                        <ul>
+
+                            <li><i class="fa-solid fa-location-dot"></i></li>
+
+                            <li><a href="">05-59 Vertex Tower A, Singapore</a></li>
+                        </ul>
+                        <ul>
+                            <li><i class="fa-solid fa-phone"></i></li>
+                            <li><a href="">+65 98527675</a></li>
+                        </ul>
+                        <ul>
+                            <li><i class="fa-solid fa-envelope"></i></li>
+                            <li><a href="">support@dss.com.sg</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-------------------------Mobile-view---------------------------------->
+        <div class="footer-listsmb">
+
+            <div class="footer-listmb">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About Us</a></li>
+                    <li><a href="">Contact Us</a></li>
+
+                </ul>
+            </div>
+            <div class="footer-listmb">
+                <h4>Privacy Policy</h4>
+                <ul>
+                    <li><a href="">Privacy Policy</a></li>
+                    <li><a href="">Terms and Condition</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-listmb">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i>&nbsp;&nbsp; 05-59 Vertex Tower A, Singapore</li>
+                    <li><i class="fa-solid fa-phone"></i>&nbsp;&nbsp; +65 98527675</li>
+                    <li><i class="fa-solid fa-envelope"></i> &nbsp;&nbsp;support@dss.com.sg</li>
+                </ul>
+
+            </div>
+        </div>
+        <!-------------------------------------------------------------------------->
+        <hr width="90%" class="mb-shr" style="margin:3rem 0 0 4rem">
+        <hr class="mb-shr1">
+        <div class="footer-section">
+            <p>Join Our Newsletters</p>
+            <div class="footer-form">
+                <input type="text" placeholder="Email address" />
+                <button>Subscribe</button>
+            </div>
+        </div>
+        <hr class="join-hr" width="90%" style="margin:6rem 0 0 4rem">
+        <hr class="join-hr2">
+        <div class="copyrights">
+            <p>&copy; Copyright 2025 TraVROX. All rights reserved.</p>
+            <div class="social-links1">
+                <ul>
+                    <li><a href=""><img src="asset/Icons/Vector.png" alt="faceboook.img" /></a></li>
+                    <li><a href=""><img src="asset/Icons/Vector (1).png" alt="instgram-img" /></a></li>
+                    <li><a href=""><img src="asset/Icons/Vector (2).png" alt="twitter-img" /></i></a></li>
+                    <li><a href=""><img src="asset/Icons/Vector (3).png" alt="linkedin-img" /></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    </div>
+    <script src="asset/script/script.js"></script>
+</body>
+
+</html>
